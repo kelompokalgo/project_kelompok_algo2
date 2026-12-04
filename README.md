@@ -20,7 +20,7 @@ Validasi yang tersedia:
 3. Buka terminal di folder project, lalu jalankan:
 
 ```
-python Modul13.py
+python daftar_tugas.py
 ```
 
 4. Pilih menu dengan mengetik angka 1 sampai 6.
@@ -38,13 +38,11 @@ Pilih:
 ```
 
 ## Anggota dan Pembagian Tugas
-| Anggota | Peran | Bagian yang dikerjakan |
-|---|---|---|
-| Dhea Anita | Driver | Tambah tugas dan tampilkan tugas |
-| Nadia Aprilia | Navigator | Validasi judul dan tandai selesai |
-| Mini Natalogi | Pembuat repository | Membuat akun dan repository GitHub, hapus tugas, dan edit tugas |
-| Nurlita | Tester | Menguji semua fitur dan memberi feedback |
-| M. Ramdan Januario | GitHub Manager | Branch, review pull request, merge ke main, dan laporan |
+1. Dhea Anita (Driver): Tambah tugas dan tampilkan tugas
+2. Nadia Aprilia (Navigator): Validasi judul dan tandai selesai
+3. Mini Natalogi (GitHub Manager): Membuat akun dan repository GitHub, membuat branch, review pull request, merge ke main, dan menyusun laporan
+4. Nurlita (Tester): Menguji semua fitur dan memberi feedback
+5. M. Ramdan Januario (Fitur Tambahan): Hapus tugas dan edit tugas
 
 ## Alur Kolaborasi
 1. Repository dibuat dan anggota diundang sebagai collaborator
