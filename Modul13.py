@@ -43,8 +43,7 @@ def tandai_selesai():
     except ValueError:
         print("Error: Input harus berupa angka!")
 
-# === Mini Natalogi : Fitur Tambahan - Hapus & Edit ===
-def hapus_tugas():
+# === M. Ramdan Januario : Fitur Tambahan - Hapus & Edit ===def hapus_tugas():
     tampilkan_tugas()
     if not daftar_tugas:
         return
