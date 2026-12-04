@@ -1,6 +1,6 @@
 # project_kelompok_algo2
 
-Aplikasi Daftar Tugas sederhana berbasis Python yang berjalan di terminal. Dibuat oleh Kelompok 2 (Kelas FICT-1B) dengan metode pair programming dan kolaborasi melalui GitHub.
+Aplikasi Daftar Tugas sederhana berbasis Python yang berjalan di terminal. Dibuat oleh Kelompok 2 (5 anggota, Kelas FICT-1B) dengan metode pair programming dan kolaborasi melalui GitHub.
 
 ## Fitur
 1. Tambah tugas
