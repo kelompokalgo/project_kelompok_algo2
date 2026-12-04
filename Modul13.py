@@ -1,3 +1,5 @@
+# Aplikasi Daftar Tugas - Kelompok 2 FICT-1B
+# Fitur: tambah tugas dan tampilkan tugas (Dhea Anita)
 daftar_tugas = []
 status_selesai = []
 
