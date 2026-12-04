@@ -1,3 +1,6 @@
+# APLIKASI DAFTAR TUGAS - KELOMPOK 5 ORANG
+# Pair Programming + GitHub
+
 daftar_tugas = []
 status_selesai = []
 
@@ -40,7 +43,7 @@ def tandai_selesai():
     except ValueError:
         print("Error: Input harus berupa angka!")
 
-# === Mini Natalogi: Fitur Tambahan - Hapus & Edit ===
+# === Mini Natalogi : Fitur Tambahan - Hapus & Edit ===
 def hapus_tugas():
     tampilkan_tugas()
     if not daftar_tugas:
