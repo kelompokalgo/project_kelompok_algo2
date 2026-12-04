@@ -20,7 +20,7 @@ Validasi yang tersedia:
 3. Buka terminal di folder project, lalu jalankan:
 
 ```
-python daftar_tugas.py
+python Modul13.py
 ```
 
 4. Pilih menu dengan mengetik angka 1 sampai 6.
